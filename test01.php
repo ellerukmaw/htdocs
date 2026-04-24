@@ -9,9 +9,7 @@ $currentYear = 2569;
 // ================================
 $users = [];
 
-// ================================
-// Function: คำนวณอายุ
-// ================================
+
 function calculateAge($birthYear, $currentYear) {
     return $currentYear - $birthYear;
 }
